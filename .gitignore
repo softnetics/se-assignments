@@ -1,0 +1,6 @@
+# Assignment encryption files
+scripts/encrypt.sh
+*.gpg
+!assignment.tar.gz.gpg
+*.asc
+private_key*
